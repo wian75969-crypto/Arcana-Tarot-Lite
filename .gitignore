@@ -1,0 +1,21 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets and environment variables
+.env
+.streamlit/secrets.toml
+
+# Local reading history
+history/*
+
+# Windows files
+Thumbs.db
+
+# Local backup files
+app _backup.py
